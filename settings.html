@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Settings - Customize your theme and manage habit data backups.">
+  <title>Daily Habit Tracker | Settings</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dynamic Background -->
+  <div class="bg-animation-container" aria-hidden="true">
+    <div class="bg-grid-pattern"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+  </div>
+
+  <!-- Persistent Top Navbar -->
+  <nav class="app-navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <span>HabitTracker</span>
+      </a>
+      <ul class="nav-links">
+        <li>
+          <a href="index.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            Tracker
+          </a>
+        </li>
+        <li>
+          <a href="analytics.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            Analytics
+          </a>
+        </li>
+        <li>
+          <a href="templates.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            Templates
+          </a>
+        </li>
+        <li>
+          <a href="settings.html" class="nav-item active">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Settings
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="app-container">
+
+    <header class="page-banner">
+      <div>
+        <h1>Settings & Preferences</h1>
+        <p>Customize app appearance and manage habit backups.</p>
+      </div>
+    </header>
+
+    <div class="settings-list">
+
+      <!-- Dark Theme Toggle -->
+      <div class="setting-card">
+        <div class="setting-info">
+          <h3>Dark Theme Mode</h3>
+          <p>Switch between light glass and dark glass themes.</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="theme-toggle-switch">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- Export Data -->
+      <div class="setting-card">
+        <div class="setting-info">
+          <h3>Export Habit Data</h3>
+          <p>Download a backup JSON file containing all your habits and streak records.</p>
+        </div>
+        <button class="btn-secondary" onclick="exportDataJSON()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Export JSON
+        </button>
+      </div>
+
+      <!-- Import Data -->
+      <div class="setting-card">
+        <div class="setting-info">
+          <h3>Import Habit Data</h3>
+          <p>Restore your habits and history from a previously saved JSON backup file.</p>
+        </div>
+        <input type="file" id="import-json-input" accept=".json" style="display: none;" onchange="importDataJSON(event)">
+        <button class="btn-secondary" onclick="document.getElementById('import-json-input').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+          Import JSON
+        </button>
+      </div>
+
+      <!-- Reset Data -->
+      <div class="setting-card" style="border-color: rgba(239, 68, 68, 0.3)">
+        <div class="setting-info">
+          <h3 style="color: var(--danger-500)">Reset All Habits & Data</h3>
+          <p>Permanently delete all stored habits and clear completion history.</p>
+        </div>
+        <button class="btn-secondary" style="color: var(--danger-500); background: var(--danger-50); border-color: rgba(239, 68, 68, 0.2)" onclick="resetAllData()">
+          Reset Data
+        </button>
+      </div>
+
+    </div>
+
+    <footer class="app-footer">
+      <p>Stay consistent • Build great habits one day at a time</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
